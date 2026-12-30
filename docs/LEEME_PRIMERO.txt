@@ -1,0 +1,32 @@
+SAN LUIS A GOLPES - VERSION 2.2
+AJUSTE DE ALEX Y RESTAURACION DE SELECCION DE PERSONAJES
+
+1. Descomprime esta carpeta.
+2. Abre el archivo project.godot con Godot 4.8 o compatible.
+3. Ejecuta el proyecto.
+
+CAMBIOS:
+- Alex se dibuja mediante codigo, sin depender de sprites recortados.
+- Se redujo su altura para acercarla a la escala de los demas personajes.
+- Se corrigio la union entre torso, cintura y piernas: la polo baja hasta cubrir la cintura.
+- Los pies terminan en la misma linea del suelo que los demas personajes.
+- La sombra permanece centrada debajo de los pies.
+- Se restauraron todos los recursos de la version 2.0, incluida la ilustracion aprobada de seleccion de personajes.
+- Se conservan los recursos y sistemas existentes del proyecto.
+
+NOTA: Esta version fue revisada en sus archivos y recursos, pero no fue posible ejecutar el motor Godot en el entorno de preparacion.
+
+
+VERSION 2.4 - COMBATE DE ENEMIGOS
+- Los enemigos ya no quitan vida por simple contacto. Se acercan, preparan el golpe y atacan con una ventana de anticipacion.
+- El enemigo agil prepara ataques mas rapidos; el grandote tarda mas y tiene mayor alcance.
+- El jefe alterna batazos cuerpo a cuerpo (2 puntos de dano) y lanzamiento de objetos (1 punto de dano).
+- Los proyectiles se desplazan por el escenario y pueden esquivarse moviendose.
+- Durante la preparacion aparecen señales visuales para anticipar los ataques.
+
+Controles de movimiento y ataque sin cambios.
+
+
+VERSION 2.6 - CORRECCION DE TIPADO
+- Se declaro explicitamente como bool la variable in_front para evitar el error de inferencia de tipo en Godot.
+- No se modifico la logica de combate de la version 2.5.
